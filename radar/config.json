@@ -1,0 +1,7 @@
+{
+  "target_terms": ["Fall 2026", "Spring 2026", "Spring 2027", "Summer 2027"],
+  "max_age_hours": 48,
+  "require_active": true,
+  "listings_glob": ["**/.github/scripts/listings.json", "**/listings.json"],
+  "exclude_path_substrings": ["node_modules", "/out/", "/.git/"]
+}
